@@ -39,23 +39,14 @@ All three approaches converge around ~90% accuracy, which initially looks like "
 
 ## Project Structure
 news-topic-classification-progressive/
-
 ├── data/                          # train.csv, test.csv (AG News)
-
 ├── notebooks/
-
 │   ├── 01_tfidf_logistic_regression.ipynb
-
 │   ├── 02_lstm.ipynb
-
 │   └── 03_bert_finetuning.ipynb
-
 ├── models/                        # saved BERT checkpoint
-
 ├── results/                       # JSON metrics per stage
-
 ├── requirements.txt
-
 └── README.md
 
 ## Tech Stack
